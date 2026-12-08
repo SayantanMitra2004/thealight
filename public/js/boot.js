@@ -1,0 +1,1 @@
+try{if(sessionStorage.getItem('tlw')){document.documentElement.classList.add('wipe-in');sessionStorage.removeItem('tlw');setTimeout(function(){document.documentElement.classList.remove('wipe-in')},3000)}}catch(e){}

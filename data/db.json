@@ -1,0 +1,620 @@
+{
+  "settings": {
+    "siteName": "Thealight",
+    "tagline": "A cultural dramatic organisation, Kolkata · since 2001",
+    "hero": {
+      "kicker": "Silver Jubilee · 2001–2026",
+      "title": "Twenty-five years of theatre, still burning bright.",
+      "subtitle": "Thealight is a Kolkata theatre group founded on 20 June 2001 under the guidance of Atanu Sarkar. Come and watch, learn, or join us on stage.",
+      "image": "/uploads/hero/stage-group-photo.jpg",
+      "ctaText": "See what's on",
+      "ctaLink": "events.html",
+      "badgeImage": "/uploads/branding/jubilee-logo.jpg"
+    },
+    "stats": [
+      {
+        "value": "25",
+        "label": "years on stage"
+      },
+      {
+        "value": "45",
+        "label": "plays directed"
+      },
+      {
+        "value": "8",
+        "label": "festivals organised"
+      },
+      {
+        "value": "1000+",
+        "label": "awards & prizes"
+      }
+    ],
+    "logo": "/uploads/branding/thealight-logo.png",
+    "favicon": "/uploads/branding/thealight-logo.png",
+    "director": {
+      "name": "Atanu Sarkar",
+      "role": "Director & Founder",
+      "image": "/uploads/director/atanu-sarkar.png",
+      "quote": "",
+      "bio": "Mr. Atanu Sarkar is a Graduate and Diploma holder in Drama from Rabindra Bharati University, and completed 6 months of advanced theatre training under the guidance of Sangeet Natak Akademi, New Delhi. Founder of Thealight in 2001, he has directed about 25 long plays and 20 short plays, and written 5 plays.\n\nHe was awarded a National Scholarship in 2000 and a State Scholarship in 2008. He has taken part in many national and international theatre festivals: in 2008 at the National Young Directors Theatre Festival organised by Sangeet Natak Akademi at Patna; in 2012 at the International Theatre Festival organised by Sambalpur University, Odisha; and in 2013 Thealight took part in the International Folk Theatre Festival organised by Natya Chetana, Odisha.\n\nHe is a faculty member at many actors' and directors' workshops, and has directed plays across a wide range of styles in modern and modern-folk theatre. He has received many awards and prizes for direction."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "text": "Thealight, a cultural dramatic organisation, has been working since 2001 and is based in Kolkata. On 20 June 2001, some theatre students under the leadership and guidance of Atanu Sarkar formed a non-profit organisation."
+    },
+    "objectives": {
+      "title": "Objectives & Functions",
+      "text": "Thealight has received more or less a thousand awards and prizes from national and state level performances. In the years 2003–2005, 2008 and 2011–2016, Thealight organised eight national and international theatre festivals."
+    },
+    "support": {
+      "title": "Your support is really powerful.",
+      "text": "The secret to happiness lies in helping others. Never underestimate the difference you can make in the lives of the poor, the abused and the helpless.",
+      "image": "/uploads/support/support-image.jpg",
+      "donateLink": "",
+      "upiId": "",
+      "note": "To donate or sponsor a production, write to us and we will get back to you."
+    },
+    "contact": {
+      "email": "thealightkolkata@gmail.com",
+      "phone": "+91 8910824693",
+      "address": "Calcutta Training Academy, Girish Park, Kolkata – 700006",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Calcutta+Training+Academy+Girish+Park+Kolkata"
+    },
+    "social": {
+      "facebook": "",
+      "youtube": "",
+      "instagram": "",
+      "whatsapp": "https://wa.me/918910824693"
+    },
+    "footerNote": "Content and images on this site are copyright protected and copyrights vest with the respective owners. Unauthorised use is prohibited."
+  },
+  "ribbon": [
+    {
+      "text": "Silver Jubilee year: 25 years of Thealight",
+      "link": "about.html",
+      "order": 1,
+      "id": "05c37ff1b7",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "text": "5th Eka Noti · 15 Nov 2025 · Tripti Mitra Natyagriha, Rabindra Sadan",
+      "link": "events.html",
+      "order": 2,
+      "id": "bd75d27b47",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "events": [
+    {
+      "title": "5th Eka Noti",
+      "date": "2025-11-15",
+      "timeNote": "6:25 onwards",
+      "venue": "Tripti Mitra Natyagriha, Rabindra Sadan",
+      "image": "/uploads/events/eka-noti-rangoli.jpg",
+      "summaryTitle": "Three actresses on three individual plays.",
+      "summary": "Witness our year-wide programme where individual actresses perform their own play. One-woman-show.",
+      "slots": [
+        {
+          "time": "6:30",
+          "title": "Amritar Sandhane",
+          "sub": "By Shampa Das Sarkar, 45 minutes"
+        },
+        {
+          "time": "7:30",
+          "title": "Amritar Sandhane",
+          "sub": "By Shampa Das Sarkar, 45 minutes"
+        },
+        {
+          "time": "8:30",
+          "title": "Amritar Sandhane",
+          "sub": "By Shampa Das Sarkar, 45 minutes"
+        }
+      ],
+      "bookUrl": "",
+      "bookingOpen": false,
+      "featured": true,
+      "order": 1,
+      "id": "348b00dc4a",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "news": [
+    {
+      "title": "5th Eka Noti at Tripti Mitra Natyagriha",
+      "date": "2025-11-15",
+      "image": "/uploads/events/eka-noti-rangoli.jpg",
+      "excerpt": "Three actresses on three individual plays, as part of our year-wide one-woman-show programme.",
+      "body": "Witness our year-wide programme where individual actresses perform their own play.\n\nThe 5th Eka Noti was held at Tripti Mitra Natyagriha, Rabindra Sadan, on 15 November 2025.",
+      "order": 1,
+      "id": "5877634c2c",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "productions": [
+    {
+      "title": "Chua Chandan",
+      "subtitle": "A Thealight production",
+      "poster": "/uploads/productions/chua-chandan.jpg",
+      "year": "",
+      "duration": "",
+      "genre": "Theatre",
+      "language": "Bengali",
+      "about": "",
+      "cast": [],
+      "crew": [
+        {
+          "role": "Story",
+          "name": "Sharadindu Bandyopadhyay",
+          "image": ""
+        },
+        {
+          "role": "Dramatisation",
+          "name": "Rakesh Ghosh",
+          "image": ""
+        },
+        {
+          "role": "Design & Direction",
+          "name": "Atanu Sarkar",
+          "image": "/uploads/director/atanu-sarkar.png"
+        }
+      ],
+      "trailerUrl": "",
+      "bookUrl": "",
+      "featured": true,
+      "order": 1,
+      "id": "c247dff58a",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Shoytan",
+      "subtitle": "A Thealight production",
+      "poster": "/uploads/productions/shoytan.jpg",
+      "year": "",
+      "duration": "",
+      "genre": "Theatre",
+      "language": "Bengali",
+      "about": "",
+      "cast": [],
+      "crew": [
+        {
+          "role": "Story",
+          "name": "Anirban Basu",
+          "image": ""
+        },
+        {
+          "role": "Title",
+          "name": "Debashis Dutta",
+          "image": ""
+        },
+        {
+          "role": "Adaptation, Design & Direction",
+          "name": "Atanu Sarkar",
+          "image": "/uploads/director/atanu-sarkar.png"
+        }
+      ],
+      "trailerUrl": "",
+      "bookUrl": "",
+      "featured": true,
+      "order": 2,
+      "id": "2b8cebef69",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Fidayene",
+      "subtitle": "A Thealight production",
+      "poster": "/uploads/productions/fidayene.jpg",
+      "year": "",
+      "duration": "",
+      "genre": "Theatre",
+      "language": "Bengali",
+      "about": "",
+      "cast": [],
+      "crew": [
+        {
+          "role": "Dramatisation",
+          "name": "Mainak Sengupta",
+          "image": ""
+        },
+        {
+          "role": "Story, Design & Presentation",
+          "name": "Atanu Sarkar",
+          "image": "/uploads/director/atanu-sarkar.png"
+        }
+      ],
+      "trailerUrl": "",
+      "bookUrl": "",
+      "featured": true,
+      "order": 3,
+      "id": "2f7178909c",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Amritar Sandhane",
+      "subtitle": "A Thealight production",
+      "poster": "/uploads/productions/amritar-sandhane.jpg",
+      "year": "",
+      "duration": "",
+      "genre": "Theatre",
+      "language": "Bengali",
+      "about": "",
+      "cast": [
+        {
+          "name": "Shampa Das Sarkar",
+          "role": "Performer",
+          "image": "/uploads/members/sampa.png"
+        }
+      ],
+      "crew": [
+        {
+          "role": "Music",
+          "name": "Samson Mathur Chakraborty",
+          "image": ""
+        },
+        {
+          "role": "Design & Direction",
+          "name": "Atanu Sarkar",
+          "image": "/uploads/director/atanu-sarkar.png"
+        }
+      ],
+      "trailerUrl": "",
+      "bookUrl": "",
+      "featured": true,
+      "order": 4,
+      "id": "fc894f0884",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Brahman o Brahmani",
+      "subtitle": "A Thealight production",
+      "poster": "/uploads/productions/brahman-o-brahmani.jpg",
+      "year": "",
+      "duration": "",
+      "genre": "Theatre",
+      "language": "Bengali",
+      "about": "",
+      "cast": [],
+      "crew": [
+        {
+          "role": "Based on Thakurmar Jhuli by",
+          "name": "Dakshinaranjan Mitra Majumder",
+          "image": ""
+        },
+        {
+          "role": "Adaptation & Music",
+          "name": "Samson Mathur Chakraborty",
+          "image": ""
+        },
+        {
+          "role": "Design & Direction",
+          "name": "Atanu Sarkar",
+          "image": "/uploads/director/atanu-sarkar.png"
+        }
+      ],
+      "trailerUrl": "",
+      "bookUrl": "",
+      "featured": false,
+      "order": 5,
+      "id": "826e0d8524",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "workshops": [
+    {
+      "title": "Theatre games for young learners",
+      "image": "/uploads/workshops/workshop-000203.jpg",
+      "description": "",
+      "when": "",
+      "order": 1,
+      "id": "1dc17bae99",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Movement and group work",
+      "image": "/uploads/workshops/workshop-000208.jpg",
+      "description": "",
+      "when": "",
+      "order": 2,
+      "id": "e04853ddeb",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Voice and expression",
+      "image": "/uploads/workshops/workshop-000210.jpg",
+      "description": "",
+      "when": "",
+      "order": 3,
+      "id": "2b50684cd4",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Improvisation circle",
+      "image": "/uploads/workshops/workshop-000211.jpg",
+      "description": "",
+      "when": "",
+      "order": 4,
+      "id": "994ebff22b",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Acting basics",
+      "image": "/uploads/workshops/workshop-000330.jpg",
+      "description": "",
+      "when": "",
+      "order": 5,
+      "id": "bbfda0fda6",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Story to stage",
+      "image": "/uploads/workshops/workshop-000335.jpg",
+      "description": "",
+      "when": "",
+      "order": 6,
+      "id": "b12c68e58e",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "albums": [
+    {
+      "title": "Workshop moments",
+      "date": "",
+      "cover": "/uploads/workshops/workshop-000203.jpg",
+      "description": "Faces and games from our workshops.",
+      "items": [
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000203.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000208.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000210.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000211.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000330.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/workshops/workshop-000335.jpg",
+          "url": "",
+          "caption": ""
+        }
+      ],
+      "order": 1,
+      "id": "0c3f23200b",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Silver Jubilee",
+      "date": "",
+      "cover": "/uploads/hero/stage-group-photo.jpg",
+      "description": "Celebrating 25 years on stage.",
+      "items": [
+        {
+          "type": "image",
+          "src": "/uploads/hero/stage-group-photo.jpg",
+          "url": "",
+          "caption": "The Thealight family on stage"
+        },
+        {
+          "type": "image",
+          "src": "/uploads/events/eka-noti-rangoli.jpg",
+          "url": "",
+          "caption": "Eka Noti rangoli"
+        }
+      ],
+      "order": 2,
+      "id": "ff5d7ea6e9",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "title": "Production posters",
+      "date": "",
+      "cover": "/uploads/productions/shoytan.jpg",
+      "description": "Posters from our productions.",
+      "items": [
+        {
+          "type": "image",
+          "src": "/uploads/productions/chua-chandan.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/productions/shoytan.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/productions/fidayene.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/productions/amritar-sandhane.jpg",
+          "url": "",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "/uploads/productions/brahman-o-brahmani.jpg",
+          "url": "",
+          "caption": ""
+        }
+      ],
+      "order": 3,
+      "id": "b88e832fd5",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "team": [
+    {
+      "name": "Atanu Sarkar",
+      "role": "Director & Founder",
+      "image": "/uploads/director/atanu-sarkar.png",
+      "bio": "",
+      "group": "core",
+      "order": 1,
+      "id": "0534863e3f",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Sautindra Krishna Deb",
+      "role": "President",
+      "image": "/uploads/members/sautindra.png",
+      "bio": "",
+      "group": "core",
+      "order": 2,
+      "id": "ee374c576d",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Shanku Kr. Das",
+      "role": "Actor & Manager",
+      "image": "/uploads/members/shanku.png",
+      "bio": "",
+      "group": "core",
+      "order": 3,
+      "id": "369ff66040",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Shampa Das Sarkar",
+      "role": "Actress",
+      "image": "/uploads/members/sampa.png",
+      "bio": "",
+      "group": "member",
+      "order": 4,
+      "id": "043999840b",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Samson Mathur Chakroborty",
+      "role": "Musician & Actor",
+      "image": "/uploads/members/samson.png",
+      "bio": "",
+      "group": "member",
+      "order": 5,
+      "id": "bf0f9070b4",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Sukumar Das",
+      "role": "Actor",
+      "image": "/uploads/members/sukumar.png",
+      "bio": "",
+      "group": "member",
+      "order": 6,
+      "id": "6d8490f501",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Ruma Rajak",
+      "role": "Actress",
+      "image": "/uploads/members/ruma.png",
+      "bio": "",
+      "group": "member",
+      "order": 7,
+      "id": "5000e8e93d",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Shalyakya Das",
+      "role": "Jr. Artist",
+      "image": "/uploads/members/akaash.png",
+      "bio": "",
+      "group": "member",
+      "order": 8,
+      "id": "726917b572",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    },
+    {
+      "name": "Sayantan Mitra",
+      "role": "Jr. Artist",
+      "image": "/uploads/members/sayantan.png",
+      "bio": "",
+      "group": "member",
+      "order": 9,
+      "id": "8d2834cc5b",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "published": true
+    }
+  ],
+  "messages": [],
+  "subscribers": [],
+  "admin": {
+    "id": "admin",
+    "salt": "b6561b384cb260619dd737ed53eb6167",
+    "hash": "fa696fb62ea867a3f4de32be49d21ad124273243ec0c70689ea938c0ace4fb2a45ff00b16e6461d0a0269a2bea95053b1f30ba86ccbd2f92365bea21a331a494",
+    "isDefault": false
+  },
+  "security": [
+    {
+      "t": "2026-12-08T16:26:58.974Z",
+      "type": "password_changed",
+      "ip": "::1"
+    },
+    {
+      "t": "2026-12-08T16:26:35.614Z",
+      "type": "password_change_failed",
+      "ip": "::1"
+    },
+    {
+      "t": "2026-12-08T16:26:22.514Z",
+      "type": "password_change_failed",
+      "ip": "::1"
+    },
+    {
+      "t": "2026-12-08T16:25:59.900Z",
+      "type": "login_ok",
+      "ip": "::1",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)"
+    }
+  ]
+}
